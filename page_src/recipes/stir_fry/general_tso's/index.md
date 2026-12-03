@@ -6,7 +6,7 @@
 - 900g (2lb) chicken breast
 - 60g soy sauce
 - 60g mirin
-- 60g corn starch
+- 10g corn starch
 - 4g baking soda
 
 **Sauce:**
