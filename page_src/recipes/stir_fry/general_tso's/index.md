@@ -27,6 +27,7 @@
 - 350g (1-1.5 heads) of broccoli, cut into small pieces
 - 100g carrots, thinly sliced
 - 100g mushrooms, thinly sliced
+- (Optional) 1 dried ancho chili pepper (seeds removed)
 
 **Pan:**
 - peanut oil
@@ -47,9 +48,10 @@ Mix sauce and prepare vegetables before starting any further steps.
 
 **Aromatics:**
 1. In a small pan, heat peanut oil over medium-high heat. Wait for it to get hot.
-2. Add green onion and stir for about 1 minute.
-3. Add garlic and ginger. Stir for about 30 seconds until aromatic.
-4. Remove from heat.
+2. (Optional) Add the ancho chili pepper.
+3. Add green onion and stir for about 1 minute.
+4. Add garlic and ginger. Stir for about 30 seconds until aromatic.
+5. Remove from heat and remove the ancho chili pepper.
 
 **Stir Fry:**
 1. Heat the sauce in a large pan over medium-high heat.
